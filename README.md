@@ -6,6 +6,7 @@ A collection of my Data Structures and Algorithms implementations in C++.
 - Arrays
 - Binary Search
 - Recursive Binary Search
+- Recursive Quick Sort
 - Bubble Sort
 - Insertion Sort
 - Linked List
