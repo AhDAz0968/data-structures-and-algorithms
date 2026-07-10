@@ -14,6 +14,7 @@ A collection of my Data Structures and Algorithms implementations in C++.
 - Stack
 - Hash Table
 - STL Map
+- Graph
 
 ## Purpose
 This repository documents my journey of learning DSA by implementing algorithms and data structures from scratch.
