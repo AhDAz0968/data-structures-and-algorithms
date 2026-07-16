@@ -23,8 +23,7 @@ int main() {
         return 0;
     }
 
-    cout << "\nNodes connected to Node "
-         << node << " : ";
+    cout << "\nNodes connected to Node " << node << " : ";
 
     int count = 0;
 
@@ -37,8 +36,7 @@ int main() {
         }
     }
 
-    cout << "\nNumber of connected nodes = "
-         << count << endl;
+    cout << "\nNumber of connected nodes = " << count << endl;
 
     return 0;
 }
